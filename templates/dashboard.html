@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+    <h2>მოგესალმებით, {{ user.username }}! </h2>
+    <p>თქვენ წარმატებით შეხვედით სისტემაში.</p>
+    
+    <hr>
+    
+    <form action="{% url 'logout' %}" method="POST">
+        {% csrf_token %}
+        <button type="submit" style="background-color: red; color: white;">სისტემიდან გამოსვლა</button>
+    </form>
+</body>
+</html>

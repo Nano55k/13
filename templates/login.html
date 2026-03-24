@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>შესვლა</title>
+</head>
+<body>
+    <h2>ავტორიზაცია</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">შესვლა</button>
+    </form>
+    <hr>
+    <p>ჯერ არ ხარ დარეგისტრირებული? <a href="{% url 'register' %}">რეგისტრაცია</a></p>
+</body>
+</html>
